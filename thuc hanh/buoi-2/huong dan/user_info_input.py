@@ -1,0 +1,6 @@
+ten = input("Họ tên: ")
+tuoi = input("Tuổi: ")
+chieu_cao = input("Chiều cao (m): ")
+
+print(ten, tuoi, chieu_cao)
+print(type(tuoi), type(chieu_cao))
